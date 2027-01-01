@@ -4,7 +4,7 @@ Companion site and reference dataset for the paper by Hariprasad Sudharshan, 202
 
 This repository hosts the live visual companion and the synthetic reference dataset behind every figure in the paper. The paper itself is published on arXiv and ResearchGate.
 
-**Live visual companion:** https://brettleehari.github.io/SyncForwardProp/
+**Live visual companion:** https://openfathom.github.io/SyncForwardProp/
 
 ---
 
@@ -12,8 +12,8 @@ This repository hosts the live visual companion and the synthetic reference data
 
 - arXiv: _link to be added_
 - ResearchGate: _link to be added_
-- Main paper (PDF): https://brettleehari.github.io/SyncForwardProp/Synchronous_Forward_Propagation_Main.pdf
-- Supplementary (PDF): https://brettleehari.github.io/SyncForwardProp/Synchronous_Forward_Propagation_Supplementary.pdf
+- Main paper (PDF): https://openfathom.github.io/SyncForwardProp/Synchronous_Forward_Propagation_Main.pdf
+- Supplementary (PDF): https://openfathom.github.io/SyncForwardProp/Synchronous_Forward_Propagation_Supplementary.pdf
 
 ---
 
@@ -74,7 +74,7 @@ If you use the dataset or the framework, please cite:
   author = {Hariprasad Sudharshan},
   title  = {Synchronous Forward Propagation of Commits in N parallel Git Branches},
   year   = {2024},
-  note   = {Companion repository at https://github.com/brettleehari/SyncForwardProp}
+  note   = {Companion repository at https://github.com/openfathom/SyncForwardProp}
 }
 ```
 
